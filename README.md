@@ -73,9 +73,9 @@ Evaluate the trained model on test images and verify the classification accuracy
 
 ## PROGRAM
 
-### Name: ABISHEIK PRIYAN V
+### Name: W ALLEN JOHNSTON OZARIO
 
-### Register Number:212224230005
+### Register Number: 212224110004
 
 ```python
 import torch
